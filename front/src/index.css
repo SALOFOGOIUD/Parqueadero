@@ -1,0 +1,42 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: #eef1f6;
+}
+
+/* Centro todo el contenido */
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 32px 16px;
+}
+
+/* Contenedor principal del módulo de registro */
+.app-content {
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px; /* separación vertical entre tarjetas */
+}
+
+/* Fila para poner tarjetas pequeñas (salida, estadísticas, etc.) */
+.modules-row {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  align-items: stretch;
+}
+
+/* Hace que las tarjetas dentro de modules-row crezcan bonito */
+.modules-row > * {
+  flex: 1;
+  min-width: 260px;
+}
